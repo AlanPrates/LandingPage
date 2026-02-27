@@ -1,134 +1,268 @@
 <!DOCTYPE html>
-
 <html lang="pt-BR">
 
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" type="text/css" href="css/style.css" />
-  <link rel="stylesheet" type="text/css" href="js/hjs.js" />
-
-  <link href="css/main.css" rel="stylesheet" type="text/css" />
-  <script src="js/jquery.js"></script>
-  <script src="js/scriptfire.js"></script>
-  <title>Alan Prates</title>
+  <meta name="description"
+    content="Alan Prates - Desenvolvedor Web apaixonado por tecnologia. Portfólio com projetos em HTML5, CSS, JavaScript e PHP." />
+  <title>Alan Prates | Desenvolvedor Web</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 
 <body>
-  <header class="cabecalho">
-    <img class="cabecalho-imagem" src="img/logo.svg" title="Sempre se atualizando constantemente" alt="LOGO ALAN" />
-    <!---     <nav class="cabecalho-menu">
-        <a class="cabecalho-menu-item" href="">Home</a>
-        <a class="cabecalho-menu-item" href="">Comunidade</a>
-        <a class="cabecalho-menu-item" href="">Contato</a>
-        <a class="cabecalho-menu-item" href="">Ajuda</a>
-      </nav>
-      --->
-    <nav id="nav">
-      <button aria-label="Abrir Menu" id="btn-mobile" aria-haspopup="true" aria-controls="menu"
-        aria-expanded="false">Menu
-        <span class="lgw"></span>
+  <!-- ===== Header ===== -->
+  <header class="header" id="header">
+    <div class="header__container">
+      <a href="#" class="header__logo">
+        <img src="img/logo.svg" alt="Logo Alan Prates" class="header__logo-img" />
+      </a>
+
+      <button class="header__toggle" id="menu-toggle" aria-label="Abrir Menu" aria-expanded="false">
+        <span class="header__toggle-bar"></span>
+        <span class="header__toggle-bar"></span>
+        <span class="header__toggle-bar"></span>
       </button>
-      <ul class="menu" role="menu">
-        <a class="cabecalho-menu-item" title="Inicio" href="">Home</a>
-        <a class="cabecalho-menu-item" title="Entre na nossa comunidade" href="">Comunidade</a>
-        <a class="cabecalho-menu-item" title="Entre em contato com nosco" href="">Contato</a>
-        <a class="cabecalho-menu-item" title="Solicite ajuda com nossa equipe" href="">Ajuda</a>
-      </ul>
-    </nav>
+
+      <nav class="header__nav" id="main-nav">
+        <a href="#hero" class="header__nav-link">Home</a>
+        <a href="#about" class="header__nav-link">Sobre</a>
+        <a href="#tech" class="header__nav-link">Tecnologias</a>
+        <a href="#projects" class="header__nav-link">Projetos</a>
+        <a href="#dragon-game" class="header__nav-link">Dragon Game</a>
+        <a href="#contact" class="header__nav-link">Contato</a>
+      </nav>
+    </div>
   </header>
 
-  <main class="conteudo">
-    <section class="conteudo-principal">
-      <div class="conteudo-principal-escrito">
-        <h1 class="conteudo-escrito-titulo">Alan Prates</h1>
-        <h2 class="conteudo-escrito-subtitulo">
-          Desenvolvedor Web, apaixonado pelo que faço
-        </h2>
-        <!-- <button class="conteudo-escrito-botao">Adicione-Me</button> -->
-        <div class="frame">
-          <a href="https://api.whatsapp.com/send?phone=5573991636180&text=Ol%C3%A1!%20O%20que%20posso-lhe%20ajudar%3F">
-            <button class="custom-btn conteudo-escrito-botao">Adicione Me</button></a>
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__container">
+        <div class="hero__content reveal">
+          <span class="hero__tag">👋 Olá, eu sou</span>
+          <h1 class="hero__title">Alan Prates</h1>
+          <p class="hero__subtitle">Desenvolvedor Web apaixonado pelo que faço</p>
+          <p class="hero__description">
+            Transformo ideias em experiências digitais. Especializado em front-end com HTML5, CSS, JavaScript e PHP.
+          </p>
+          <div class="hero__actions">
+            <a href="https://api.whatsapp.com/send?phone=5573991636180&text=Ol%C3%A1!%20O%20que%20posso-lhe%20ajudar%3F"
+              class="btn btn--primary" target="_blank" rel="noopener">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                <path
+                  d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+              </svg>
+              Fale Comigo
+            </a>
+            <a href="#projects" class="btn btn--outline">Ver Projetos</a>
+          </div>
         </div>
-
-      </div>
-
-      <img class="conteudo-principal-imagem" src="img/perfil.png" alt="" />
-      <div class="tecnologia">
-        <h2> <img class="conteudo-principal-tecnologia" src="img/html5-svgrepo-com.svg" title="HTML5" alt="" />HTML5
-        </h2>
-        <h2><img class="conteudo-principal-tecnologia" src="img/css-svgrepo-com.svg" title="CSS" alt="" />CSS</h2>
-        <h2><img class="conteudo-principal-tecnologia" src="img/js-svgrepo-com.svg" title="JavaScript"
-            alt="" />JavaScript</h2>
-        <h2><img class="conteudo-principal-tecnologia" src="img/php-file-svgrepo-com.svg" title="PHP" alt="" />PHP
-      </div>
+        <div class="hero__image-wrapper reveal">
+          <div class="hero__image-glow"></div>
+          <img src="img/perfil.png" alt="Foto de Alan Prates" class="hero__image" />
+        </div>
       </div>
     </section>
-    <section class="conteudo-secundario">
-      <h1 class="conteudo-secundario-titulo">
-        Cursando Técnico em informática IFBA
-      </h1>
-      <h2 class="conteudo-secundario-subtitulo">Perfil Profissional:</h2>
-      <p class="conteudo-secundario-paragrafo">
-        O técnico em Informática, enquanto agente de sua própria história e
-        com sua formação técnica, utilizando-se dos conhecimentos adquiridos
-        deverá enfrentar e superar os desafios da vida e com sua formação
-        liderar, respeitando a participação coletiva. Construindo espaços
-        democráticos, gerenciar e capacitar equipes com desempenho inerentes à
-        função. Com uma forte formação ética, criativa, humanística, técnica,
-        solidária e crítica, devendo ser um sujeito autônomo, responsável,
-        investigador e com capacidade para compreender o significado das
-        ciências, das artes, das linguagens e das tecnologias específicas,
-        desenvolvendo atividades na área da tecnologia da informação e
-        comunicação, trabalhando sempre de forma integrada, sendo um
-        instrumento de transformação da realidade.
-      </p>
-      <h2 class="conteudo-secundario-subtitulo">Campo de atuação:</h2>
-      <p class="conteudo-secundario-paragrafo">
-        Instalação e configuração de recursos de software; Planejamento,
-        dimensionamento e administração de computadores em rede; Planejamento,
-        organização e diagramação de páginas Web; Planejamento,
-        dimensionamento e inter-operacionalização de estruturas de Banco de
-        Dados; Planejamento, análise e projeto de sistemas e programas de
-        computador; Planejamento e operacionalização de processos voltados
-        para qualidade. Análise de projetos pertinentes à área de Informática.
-        Gerenciamento, administração e alocação de recursos na implementação
-        de projetos e sistemas informatizados.
-      </p>
-      <h2 class="conteudo-secundario-subtitulo">Projetos:</h2>
-      <div class="slider">
-        <img src="projetos/04.03.2021_01.25.46_REC.png" />
-        <img src="projetos/101805922_259191028651172_8298801110013968384_o.jpg" />
-        <img src="projetos/Captura de Tela 2020-11-09 às 12.28.41.png" />
-        <img src="projetos/Captura de Tela 2020-11-09 às 12.32.02.png" />
-        <img src="projetos/nz.jpg" />
-        <img src="projetos/radio2.png" />
-        <img src="projetos/sistema.png" />
-        <img src="projetos/Captura de tela de 2022-11-23 19-19-20.png" />
-      </div>
-      <!-- partial -->
 
+    <!-- ===== About ===== -->
+    <section class="about" id="about">
+      <div class="about__container">
+        <div class="section-header reveal">
+          <span class="section-tag">Sobre Mim</span>
+          <h2 class="section-title">Perfil Profissional</h2>
+        </div>
+        <div class="about__grid">
+          <div class="about__card reveal">
+            <div class="about__card-icon">🎓</div>
+            <h3>Formação</h3>
+            <p>Cursando Técnico em Informática no IFBA, com forte formação ética, criativa, humanística e técnica.</p>
+          </div>
+          <div class="about__card reveal">
+            <div class="about__card-icon">💻</div>
+            <h3>Desenvolvimento</h3>
+            <p>Planejamento, organização e diagramação de páginas Web. Análise e projeto de sistemas e programas.</p>
+          </div>
+          <div class="about__card reveal">
+            <div class="about__card-icon">🔧</div>
+            <h3>Infraestrutura</h3>
+            <p>Instalação e configuração de recursos de software. Dimensionamento e administração de redes.</p>
+          </div>
+          <div class="about__card reveal">
+            <div class="about__card-icon">📊</div>
+            <h3>Banco de Dados</h3>
+            <p>Planejamento, dimensionamento e inter-operacionalização de estruturas de Banco de Dados.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Technologies ===== -->
+    <section class="tech" id="tech">
+      <div class="tech__container">
+        <div class="section-header reveal">
+          <span class="section-tag">Skills</span>
+          <h2 class="section-title">Tecnologias</h2>
+        </div>
+        <div class="tech__grid">
+          <div class="tech__card reveal">
+            <img src="img/html5-svgrepo-com.svg" alt="HTML5" class="tech__icon" />
+            <span class="tech__name">HTML5</span>
+          </div>
+          <div class="tech__card reveal">
+            <img src="img/css-svgrepo-com.svg" alt="CSS" class="tech__icon" />
+            <span class="tech__name">CSS</span>
+          </div>
+          <div class="tech__card reveal">
+            <img src="img/js-svgrepo-com.svg" alt="JavaScript" class="tech__icon" />
+            <span class="tech__name">JavaScript</span>
+          </div>
+          <div class="tech__card reveal">
+            <img src="img/php-file-svgrepo-com.svg" alt="PHP" class="tech__icon" />
+            <span class="tech__name">PHP</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section class="projects" id="projects">
+      <div class="projects__container">
+        <div class="section-header reveal">
+          <span class="section-tag">Portfólio</span>
+          <h2 class="section-title">Projetos</h2>
+        </div>
+        <div class="projects__grid">
+          <a href="#dragon-game" class="project-card project-card--featured reveal">
+            <div class="project-card__preview">
+              <img src="projetos/04.03.2021_01.25.46_REC.png" alt="Dragon Fire Game" loading="lazy" />
+              <div class="project-card__overlay">
+                <span class="project-card__cta">🐉 Jogar Agora ↓</span>
+              </div>
+            </div>
+            <div class="project-card__info">
+              <h3>Dragon Fire</h3>
+              <p>Jogo interativo com canvas HTML5</p>
+            </div>
+          </a>
+          <div class="project-card reveal">
+            <div class="project-card__preview">
+              <img src="projetos/101805922_259191028651172_8298801110013968384_o.jpg" alt="Projeto" loading="lazy" />
+            </div>
+            <div class="project-card__info">
+              <h3>Projeto Web</h3>
+              <p>Desenvolvimento front-end</p>
+            </div>
+          </div>
+          <div class="project-card reveal">
+            <div class="project-card__preview">
+              <img src="projetos/Captura de Tela 2020-11-09 às 12.28.41.png" alt="Sistema" loading="lazy" />
+            </div>
+            <div class="project-card__info">
+              <h3>Interface Web</h3>
+              <p>Design responsivo</p>
+            </div>
+          </div>
+          <div class="project-card reveal">
+            <div class="project-card__preview">
+              <img src="projetos/nz.jpg" alt="Projeto NZ" loading="lazy" />
+            </div>
+            <div class="project-card__info">
+              <h3>NZ Design</h3>
+              <p>Layout moderno</p>
+            </div>
+          </div>
+          <div class="project-card reveal">
+            <div class="project-card__preview">
+              <img src="projetos/radio2.png" alt="Rádio Online" loading="lazy" />
+            </div>
+            <div class="project-card__info">
+              <h3>Rádio Online</h3>
+              <p>Streaming de áudio</p>
+            </div>
+          </div>
+          <div class="project-card reveal">
+            <div class="project-card__preview">
+              <img src="projetos/sistema.png" alt="Sistema" loading="lazy" />
+            </div>
+            <div class="project-card__info">
+              <h3>Sistema Web</h3>
+              <p>Aplicação completa</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Dragon Game ===== -->
+    <section class="dragon-section" id="dragon-game">
+      <div class="dragon-section__container">
+        <div class="section-header reveal">
+          <span class="section-tag">🐉 Mini Game</span>
+          <h2 class="section-title">Dragon Fire</h2>
+          <p class="dragon-section__subtitle">Arraste o dragão com o mouse e pressione "1" para lançar bolas de fogo!
+          </p>
+        </div>
+        <div class="dragon-section__game reveal">
+          <div class="dragon-section__canvas-wrapper">
+            <canvas id="scene" width="1000" height="600"></canvas>
+          </div>
+          <div class="dragon-section__controls">
+            <div class="dragon-control">
+              <span class="dragon-control__icon">🖱️</span>
+              <div>
+                <strong>Arrastar</strong>
+                <p>Clique e arraste o dragão</p>
+              </div>
+            </div>
+            <div class="dragon-control">
+              <span class="dragon-control__icon">🔥</span>
+              <div>
+                <strong>Tecla "1"</strong>
+                <p>Lançar bola de fogo</p>
+              </div>
+            </div>
+            <div class="dragon-control">
+              <span class="dragon-control__icon">🎯</span>
+              <div>
+                <strong>Mover Mouse</strong>
+                <p>Direcionar o dragão</p>
+              </div>
+            </div>
+          </div>
+          <div class="dragon-section__score" id="score-display">Pontos: 0</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact CTA ===== -->
+    <section class="contact" id="contact">
+      <div class="contact__container reveal">
+        <h2 class="contact__title">Vamos trabalhar juntos?</h2>
+        <p class="contact__text">Entre em contato e vamos criar algo incrível.</p>
+        <a href="https://api.whatsapp.com/send?phone=5573991636180&text=Ol%C3%A1!%20O%20que%20posso-lhe%20ajudar%3F"
+          class="btn btn--primary btn--lg" target="_blank" rel="noopener">
+          Entrar em Contato
+        </a>
+      </div>
     </section>
   </main>
 
-
-  <!---------------------------------------------------------------->
-
-  <footer class="rodape">
-
-    <img class="rodape-imagem" src="img/rodape.svg" title="Venha codar com nossa equipe" alt="" />
-    <h3 class="rodape-texto">Copyright © 2022 Alan Prates . All rights reserved.</h3>
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer__container">
+      <img src="img/rodape.svg" alt="" class="footer__illustration" />
+      <p class="footer__text">Copyright &copy; 2026 <strong>Alan Prates</strong>. Todos os direitos reservados.</p>
+    </div>
   </footer>
-  <script src='https://ajax.googleapis.com/ajax/libs/jquery/1.11.3/jquery.min.js'></script>
-  <script src="js/hjs.js"></script>
-  <script src="js/ijs.js"></script>
-  <script src="js/script.js"></script>
-  <div class="container">
-    <canvas id="scene" width="1000" height="600"></canvas>
-  </div>
-  <script src="js/slider.js"></script>
-  <p class="paragraph"> Projeto em desenvolvimento por Alan Prates</P>
 
+  <script src="dragon-game/js/game.js"></script>
+  <script src="js/script.js"></script>
 </body>
 
 </html>
